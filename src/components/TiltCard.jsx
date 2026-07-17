@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { motion, useMotionTemplate, useMotionValue, useSpring } from 'framer-motion';
 
-export default function TiltCard({ children, className = '' }) {
+export default function TiltCard({ children, className = '', image, imageAlt = '' }) {
   const ref = useRef(null);
   const [glow, setGlow] = useState({ x: 50, y: 50 });
 
@@ -35,8 +35,18 @@ export default function TiltCard({ children, className = '' }) {
       style={{ rotateX: springX, rotateY: springY, transformPerspective: 900 }}
       whileHover={{ scale: 1.02, y: -6 }}
       transition={{ type: 'spring', stiffness: 260, damping: 20 }}
-      className={`group relative rounded-3xl border border-white/10 bg-noir-800/60 p-8 ${className}`}
+      className={`group relative overflow-hidden rounded-3xl border border-white/10 bg-noir-800/60 p-8 ${className}`}
     >
+      {image && (
+        <>
+          <img
+            src={image}
+            alt={imageAlt}
+            className="absolute inset-0 h-full w-full object-cover opacity-25 transition-opacity duration-500 group-hover:opacity-40"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-noir-900 via-noir-900/85 to-noir-900/40" />
+        </>
+      )}
       <motion.div
         aria-hidden
         className="pointer-events-none absolute -inset-px rounded-3xl opacity-0 transition-opacity duration-300 group-hover:opacity-100"

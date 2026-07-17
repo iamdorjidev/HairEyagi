@@ -56,7 +56,7 @@ export default function Navbar() {
               <Scissors className="h-4 w-4 text-gold-300" strokeWidth={1.5} />
             </span>
             <span className="font-display text-xl tracking-wide text-ivory-100">
-              Hair <span className="text-gradient-gold italic">Eyagi</span>
+              Yolo <span className="text-gradient-gold italic">Hair</span>
             </span>
           </a>
 
@@ -74,11 +74,11 @@ export default function Navbar() {
 
           <div className="hidden items-center gap-4 md:flex">
             <a
-              href="tel:094104500"
+              href="tel:0275688898"
               className="flex items-center gap-2 text-[13px] font-medium text-ivory-300/80 transition-colors hover:text-gold-300"
             >
               <Phone className="h-3.5 w-3.5" strokeWidth={1.5} />
-              09 410 4500
+              027 568 8898
             </a>
             <a
               href="#contact"

@@ -31,7 +31,7 @@ export default function SocialProof() {
     <section className="relative border-y border-white/5 bg-noir-900/60 py-10">
       <div className="mx-auto mb-6 max-w-3xl px-6 text-center">
         <p className="text-xs font-semibold uppercase tracking-[0.3em] text-gold-400/80">
-          Signature Services &middot; Trusted since day one in Sunnynook
+          Signature Services &middot; Trusted since day one in Rosedale
         </p>
       </div>
       <div className="mask-fade-x overflow-hidden">

@@ -1,28 +1,28 @@
 import { motion } from 'framer-motion';
-import { MapPin } from 'lucide-react';
-import loungeImg from '../assets/interior-lounge-1.webp';
-import stationImg from '../assets/interior-station.webp';
-import resultImg from '../assets/client-result-hair.webp';
+import { MapPin, Star } from 'lucide-react';
+import wideStudioImg from '../assets/interior-wide-studio.webp';
+import mirrorImg from '../assets/mirror-selfie-curlers.webp';
+import shelfImg from '../assets/shelf-accessories.webp';
 
 const items = [
   {
-    img: loungeImg,
-    title: 'Relax in the Lounge',
-    caption: 'A calm waiting space designed for unwinding before your appointment.',
+    img: wideStudioImg,
+    title: 'Our Studio',
+    caption: 'Bright, modern styling stations in the heart of Rosedale.',
     span: 'md:col-span-7',
     delay: 0,
   },
   {
-    img: stationImg,
-    title: 'Our Styling Studio',
-    caption: 'Fully equipped stations for colour, cuts, and finishing.',
+    img: mirrorImg,
+    title: 'In the Chair',
+    caption: 'Every visit is a little ritual — mirror-side and unhurried.',
     span: 'md:col-span-5',
     delay: 0.15,
   },
   {
-    img: resultImg,
-    title: 'Silky, Healthy Results',
-    caption: 'Real client results — smooth, glossy, salon-fresh hair.',
+    img: shelfImg,
+    title: 'Curated Products',
+    caption: 'Premium accessories and finishing touches, hand-picked.',
     span: 'md:col-span-5',
     delay: 0.3,
   },
@@ -53,7 +53,7 @@ export default function Showcase() {
             Step Inside
           </p>
           <h2 className="font-display text-4xl text-ivory-100 sm:text-5xl">
-            Our studio in <span className="text-gradient-gold italic">Sunnynook</span>
+            The craft behind <span className="text-gradient-gold italic">Rosedale&rsquo;s</span> favourite salon
           </h2>
         </motion.div>
 
@@ -82,19 +82,35 @@ export default function Showcase() {
           ))}
         </div>
 
-        <motion.a
-          href="https://www.google.com/maps/search/?api=1&query=Hair+Eyagi+Salon+120+Sunnynook+Road+Sunnynook+Auckland+0620"
-          target="_blank"
-          rel="noopener noreferrer"
-          initial={{ opacity: 0, y: 20 }}
+        <motion.div
+          initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.5 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
-          className="mx-auto mt-10 flex w-fit items-center gap-2 text-sm font-medium text-ivory-300/80 transition-colors hover:text-gold-300"
+          viewport={{ once: true, amount: 0.4 }}
+          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1], delay: 0.3 }}
+          className="mt-6 flex flex-col items-center justify-between gap-6 rounded-3xl border border-gold-500/20 bg-gradient-to-r from-gold-500/10 via-noir-800/60 to-noir-800/60 p-8 sm:flex-row"
         >
-          <MapPin className="h-4 w-4" strokeWidth={1.5} />
-          120 Sunnynook Road, Sunnynook, Auckland 0620 &middot; Get Directions
-        </motion.a>
+          <div className="flex items-center gap-4">
+            <span className="flex items-center gap-0.5 text-gold-400">
+              {Array.from({ length: 5 }).map((_, i) => (
+                <Star key={i} className="h-5 w-5 fill-current" strokeWidth={0} />
+              ))}
+            </span>
+            <div className="text-left">
+              <p className="font-display text-2xl text-ivory-100">4.8 out of 5</p>
+              <p className="text-sm text-ivory-300/70">170 Google reviews &middot; Hairdresser in Auckland</p>
+            </div>
+          </div>
+
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Yolo+Hair+Salon+15%2F94+Rosedale+Road+Rosedale+Auckland+0632"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center gap-2 rounded-full border border-gold-400/50 px-6 py-3 text-sm font-medium text-ivory-100 transition-colors hover:border-gold-400 hover:text-gold-200"
+          >
+            <MapPin className="h-4 w-4" strokeWidth={1.5} />
+            15/94 Rosedale Road, Rosedale &middot; Get Directions
+          </a>
+        </motion.div>
       </div>
     </section>
   );

@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { ArrowRight, Phone, Star } from 'lucide-react';
 import MagneticButton from './MagneticButton';
-import heroImage from '../assets/hero-styling.jpg';
+import heroImage from '../assets/storefront-arch-sign.webp';
 
 const HEADLINE_LINE_1 = 'Where Beautiful Hair';
 const HEADLINE_LINE_2 = 'Becomes an Art Form';
@@ -58,8 +58,8 @@ export default function Hero() {
       <div className="absolute inset-0">
         <img
           src={heroImage}
-          alt="Stylist finishing a client's blowout at Hair Eyagi Salon"
-          className="h-full w-full object-cover opacity-45"
+          alt="The illuminated arch entrance at Yolo Hair Salon, Rosedale"
+          className="h-full w-full object-cover object-top opacity-55"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-noir-950/60 via-noir-950/75 to-noir-950" />
         <div className="absolute inset-0 bg-gradient-to-r from-noir-950 via-transparent to-noir-950" />
@@ -87,7 +87,7 @@ export default function Hero() {
             ))}
           </span>
           <span className="text-xs font-medium tracking-wide text-ivory-200/90">
-            4.3 rating &middot; 151 Google reviews &middot; Sunnynook, Auckland
+            4.8 rating &middot; 170 Google reviews &middot; Rosedale, Auckland
           </span>
         </motion.div>
 
@@ -108,7 +108,7 @@ export default function Hero() {
           className="mx-auto mt-7 max-w-xl text-balance text-base leading-relaxed text-ivory-300/80 sm:text-lg"
         >
           Expert colour, precision cutting, and bespoke styling in the heart of
-          Sunnynook &mdash; crafted by colourists who treat every head of hair
+          Rosedale &mdash; crafted by colourists who treat every head of hair
           like a masterpiece.
         </motion.p>
 
@@ -130,12 +130,12 @@ export default function Hero() {
 
           <MagneticButton
             as="a"
-            href="tel:094104500"
+            href="tel:0275688898"
             strength={0.25}
             className="inline-flex items-center gap-2.5 rounded-full border border-ivory-100/20 bg-white/5 px-8 py-4 text-sm font-semibold uppercase tracking-[0.15em] text-ivory-100 backdrop-blur-md transition-colors hover:border-gold-400/50 hover:text-gold-200"
           >
             <Phone className="h-4 w-4" strokeWidth={1.5} />
-            09 410 4500
+            027 568 8898
           </MagneticButton>
         </motion.div>
       </div>

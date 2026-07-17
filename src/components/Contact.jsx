@@ -5,13 +5,13 @@ import FloatingField from './FloatingField';
 import MagneticButton from './MagneticButton';
 
 const HOURS = [
-  ['Monday', '9:30 am – 6 pm'],
-  ['Tuesday', '9:30 am – 6 pm'],
-  ['Wednesday', '9:30 am – 6 pm'],
-  ['Thursday', '9:30 am – 6 pm'],
-  ['Friday', '9:30 am – 6 pm'],
-  ['Saturday', '9:30 am – 6 pm'],
-  ['Sunday', 'Closed'],
+  ['Monday', '9 am – 7 pm'],
+  ['Tuesday', '9 am – 7 pm'],
+  ['Wednesday', '9 am – 7 pm'],
+  ['Thursday', '9 am – 7 pm'],
+  ['Friday', '9 am – 7 pm'],
+  ['Saturday', '9 am – 7 pm'],
+  ['Sunday', '9 am – 7 pm'],
 ];
 
 const fadeUp = {
@@ -70,9 +70,9 @@ export default function Contact() {
                   <div>
                     <p className="text-sm font-semibold text-ivory-100">Visit the studio</p>
                     <p className="mt-1 text-sm text-ivory-300/70">
-                      120 Sunnynook Road, Sunnynook,
+                      15/94 Rosedale Road, Rosedale,
                       <br />
-                      Auckland 0620
+                      Auckland 0632
                     </p>
                   </div>
                 </div>
@@ -81,10 +81,10 @@ export default function Contact() {
                   <div>
                     <p className="text-sm font-semibold text-ivory-100">Call to book</p>
                     <a
-                      href="tel:094104500"
+                      href="tel:0275688898"
                       className="mt-1 inline-block text-sm text-ivory-300/70 transition-colors hover:text-gold-300"
                     >
-                      09 410 4500
+                      027 568 8898
                     </a>
                   </div>
                 </div>

@@ -1,25 +1,31 @@
 import { motion } from 'framer-motion';
 import { Palette, Scissors, Gem } from 'lucide-react';
 import TiltCard from './TiltCard';
+import colourImg from '../assets/color-auburn-red.webp';
+import stylingImg from '../assets/style-braids-cornrow.webp';
+import luxuryImg from '../assets/interior-reception-desk.webp';
 
 const PROPS = [
   {
     icon: Palette,
     title: 'Master Colourists',
     description:
-      'From subtle balayage to full colour correction, every formula is hand-mixed to complement your skin tone and lifestyle.',
+      'From vivid fashion tones to full colour correction, every formula is hand-mixed to complement your skin tone and lifestyle.',
+    image: colourImg,
   },
   {
     icon: Scissors,
     title: 'Precision Styling',
     description:
-      'Cuts and blowouts tailored to your hair’s natural texture, engineered to grow out beautifully between visits.',
+      'Cuts, braids, and blowouts tailored to your hair’s natural texture, engineered to look sharp between visits.',
+    image: stylingImg,
   },
   {
     icon: Gem,
     title: 'Luxury Experience',
     description:
-      'A calm, private studio in Sunnynook with premium products, unhurried appointments, and honest advice.',
+      'A calm, private studio in Rosedale with premium products, unhurried appointments, and honest advice.',
+    image: luxuryImg,
   },
 ];
 
@@ -45,7 +51,7 @@ export default function ValueProps() {
           className="mx-auto mb-16 max-w-2xl text-center"
         >
           <p className="mb-3 text-xs font-semibold uppercase tracking-[0.3em] text-gold-400/80">
-            The Hair Eyagi Difference
+            The Yolo Hair Difference
           </p>
           <h2 className="font-display text-4xl text-ivory-100 sm:text-5xl">
             Craft, care, and <span className="text-gradient-gold italic">consistency</span>
@@ -59,10 +65,10 @@ export default function ValueProps() {
           viewport={{ once: true, amount: 0.2 }}
           className="grid gap-6 md:grid-cols-3"
         >
-          {PROPS.map(({ icon: Icon, title, description }) => (
+          {PROPS.map(({ icon: Icon, title, description, image }) => (
             <motion.div key={title} variants={cardVariants}>
-              <TiltCard className="h-full">
-                <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-2xl border border-gold-500/30 bg-gold-500/10">
+              <TiltCard className="h-full min-h-[19rem]" image={image} imageAlt={title}>
+                <div className="mb-6 flex h-12 w-12 items-center justify-center rounded-2xl border border-gold-500/30 bg-gold-500/10 backdrop-blur-sm">
                   <Icon className="h-5.5 w-5.5 text-gold-300" strokeWidth={1.5} />
                 </div>
                 <h3 className="mb-3 font-display text-2xl text-ivory-100">{title}</h3>
